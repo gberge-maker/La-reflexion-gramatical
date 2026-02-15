@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Reflexión Gramatical - 1.º de Bachillerato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Merriweather:wght@300;400;700&family=Azeret+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+/* 1. CONFIGURACIÓN BASE */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f1f1f1;
+  margin: 0;
+  padding: 20px 0;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+.slide-container {
+  align-items: center;
+  background-color: #fffaf1;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Arimo', sans-serif;
+  height: 720px;
+  justify-content: center;
+  overflow: hidden;
+  padding: 40px 70px;
+  position: relative;
+  width: 1280px;
+}
+
+.slide-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(#e5e1d8 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.slide-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* 2. TIPOGRAFÍA Y ESTILO */
+h1, h2, h3, h4 {
+  font-family: 'Merriweather', serif;
+  color: #2c2c2c;
+  margin: 0;
+}
+
+.slide-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: left;
+  width: 100%;
+  border-left: 6px solid #b08d57;
+  padding-left: 20px;
+  text-transform: uppercase;
+}
+
+p, li, td, th {
+  font-size: 17px;
+  line-height: 1.4;
+  color: #4a4a4a;
+}
+
+.ejemplo {
+    font-style: italic;
+    color: #5d6d7e;
+    border-left: 2px solid #b08d57;
+    padding-left: 15px;
+    margin: 4px 0;
+}
+
+/* 3. LAYOUTS */
+.title-layout {
+  text-align: center;
+  border: 1px solid #2c2c2c;
+  padding: 60px;
+  border-radius: 40px;
+  background-color: #fff;
+}
+
+.title-layout h1 {
+  font-size: 64px;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+.title-layout .subtitle {
+  font-size: 20px;
+  font-family: 'Azeret Mono', monospace;
+  color: #b08d57;
+  margin-top: 15px;
+}
+
+.content-area {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  width: 100%;
+}
+
+.grid-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 100%;
+}
+
+.tile {
+  background-color: #f7f3e9;
+  border: 1px solid #e5e1d8;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tile h3 {
+  font-size: 19px;
+  color: #b08d57;
+}
+
+.table-layout table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.table-layout th, .table-layout td {
+  border: 1px solid #e5e1d8;
+  padding: 10px;
+  text-align: left;
+}
+
+.table-layout th {
+  background-color: #f7f3e9;
+  font-weight: 700;
+  color: #b08d57;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.bolacha-box {
+    background-color: #fdf2f2;
+    border-left: 6px solid #c0392b;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.bolacha-symbol {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c0392b;
+    margin-right: 6px;
+}
+
+.planes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.plane-card {
+    background: #fff;
+    border: 1px solid #e5e1d8;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.plane-card i {
+    font-size: 24px;
+    color: #b08d57;
+    width: 35px;
+    text-align: center;
+}
+
+.image-text {
+    font-family: 'Azeret Mono', monospace;
+    font-size: 11px;
+    color: #b08d57;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Portada -->
+<div class="slide-container" id="slide1">
+    <div class="title-layout">
+        <h1>La Reflexión Gramatical</h1>
+        <p class="subtitle">Georgina Via | 1.º de Bachillerato</p>
+    </div>
+</div>
+
+<!-- Slide 2: El sistema lingüístico -->
+<div class="slide-container" id="slide2">
+    <h2 class="slide-title">El sistema lingüístico</h2>
+    <div class="content-area">
+        <div class="grid-content">
+            <div class="tile">
+                <h3>Gramaticalidad</h3>
+                <p>Propiedad de las secuencias construidas según las reglas del sistema.</p>
+                <p class="ejemplo">"El niño come pan." (Gramatical)</p>
+                <p class="ejemplo">*"Pan el niño come." (Agramatical)</p>
+            </div>
+            <div class="tile">
+                <h3>Aceptabilidad</h3>
+                <p>Valoración de un enunciado según su sentido lógico y contexto.</p>
+                <p class="ejemplo">"Las piedras cantan ópera." (Gramatical pero inaceptable)</p>
+            </div>
+            <div class="tile" style="grid-column: span 2;">
+                <h3>Normatividad</h3>
+                <p>Criterio social sobre el uso correcto en la lengua estándar.</p>
+                <div class="bolacha-box">
+                    <span class="bolacha-symbol">⊗</span> <span class="ejemplo">⊗ Habían muchas personas.</span> (Uso impersonal incorrecto) <br>
+                    <span class="bolacha-symbol">⊗</span> <span class="ejemplo">⊗ Se cayó, rompiéndose el brazo.</span> (Gerundio de posterioridad)
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Gramática Descriptiva vs Normativa -->
+<div class="slide-container" id="slide3">
+    <h2 class="slide-title">Tipos de Gramática</h2>
+    <div class="content-area">
+        <div class="grid-content">
+            <div class="tile">
+                <h3>Gramática Descriptiva</h3>
+                <p>Analiza y explica cómo funciona la lengua en la realidad de los hablantes.</p>
+                <p class="ejemplo">Registra el uso de "me se ha caído" en ciertos entornos sociales.</p>
+            </div>
+            <div class="tile">
+                <h3>Gramática Normativa</h3>
+                <p>Prescribe los usos correctos para mantener la unidad de la lengua estándar.</p>
+                <p class="ejemplo">Dictamina que la forma correcta es "se me ha caído".</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: Propiedades I -->
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Propiedades del Lenguaje I</h2>
+    <div class="content-area">
+        <div class="grid-content">
+            <div class="tile">
+                <h3>Arbitrariedad</h3>
+                <p>Relación convencional entre significante y significado.</p>
+                <p class="ejemplo">Mesa (Esp) / Table (Ing) / Bord (Cat).</p>
+            </div>
+            <div class="tile">
+                <h3>Composicionalidad</h3>
+                <p>Unidades discretas se combinan para formar mensajes complejos.</p>
+                <p class="ejemplo">/s, o, l/ → Sol.</p>
+            </div>
+            <div class="tile" style="grid-column: span 2;">
+                <h3>Desplazamiento</h3>
+                <p>Capacidad de hablar de tiempos o lugares remotos, e incluso inexistentes.</p>
+                <p class="ejemplo">"Napoleón perdió en Waterloo" o "Mañana iré a la Luna".</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: Propiedades II: Productividad vs Recursividad -->
+<div class="slide-container" id="slide5">
+    <h2 class="slide-title">Propiedades del Lenguaje II</h2>
+    <div class="content-area">
+        <div class="grid-content">
+            <div class="tile">
+                <h3>Productividad</h3>
+                <p>Capacidad infinita de crear y entender enunciados nuevos.</p>
+                <p class="ejemplo">"Un pingüino rosa lee a Platón en Marte." (Nunca oído, pero se entiende).</p>
+            </div>
+            <div class="tile">
+                <h3>Recursividad</h3>
+                <p>Propiedad formal de insertar una estructura dentro de otra del mismo tipo.</p>
+                <p class="ejemplo">"El primo [del vecino [de mi tía [que vive en...]]]".</p>
+            </div>
+        </div>
+        <div class="accent-box" style="background: #fff; border: 1px solid #b08d57; padding: 15px; margin-top: 20px; border-radius: 8px;">
+            <p><strong>Diferencia clave:</strong> La <strong>productividad</strong> es el resultado creativo; la <strong>recursividad</strong> es el mecanismo sintáctico que lo hace posible.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6: Propiedades III -->
+<div class="slide-container" id="slide6">
+    <h2 class="slide-title">Propiedades del Lenguaje III</h2>
+    <div class="content-area">
+        <div class="grid-content">
+            <div class="tile">
+                <h3>Reflexividad</h3>
+                <p>El lenguaje se usa para hablar de sí mismo (Función metalingüística).</p>
+                <p class="ejemplo">"Sustantivo es una categoría gramatical."</p>
+            </div>
+            <div class="tile">
+                <h3>Falta de univocidad</h3>
+                <p>No hay una relación 1 a 1 exclusiva entre forma y significado.</p>
+                <p class="ejemplo">Polisemia: "Banco" (asiento / entidad). Sinonimia: "Pelo / Cabello".</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 7: Planos del Lenguaje -->
+<div class="slide-container" id="slide7">
+    <h2 class="slide-title">Los Planos del Lenguaje</h2>
+    <div class="content-area">
+        <div class="planes-grid">
+            <div class="plane-card">
+                <i class="fa-solid fa-ear-listen"></i>
+                <div>
+                    <span class="image-text"></span>
+                    <h4>Plano Fónico</h4>
+                    <p>Sonidos, sílabas y entonación.</p>
+                </div>
+            </div>
+            <div class="plane-card">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <div>
+                    <span class="image-text"></span>
+                    <h4>Plano Morfológico</h4>
+                    <p>Estructura interna de palabras.</p>
+                </div>
+            </div>
+            <div class="plane-card">
+                <i class="fa-solid fa-diagram-project"></i>
+                <div>
+                    <span class="image-text"></span>
+                    <h4>Plano Sintáctico</h4>
+                    <p>Reglas de combinación oracional.</p>
+                </div>
+            </div>
+            <div class="plane-card">
+                <i class="fa-solid fa-book"></i>
+                <div>
+                    <span class="image-text"></span>
+                    <h4>Plano Léxico</h4>
+                    <p>Vocabulario y redes semánticas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 8: Modalidades Oracionales -->
+<div class="slide-container" id="slide8">
+    <h2 class="slide-title">Modalidades Oracionales</h2>
+    <div class="content-area">
+        <div class="table-layout">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Modalidad</th>
+                        <th>Actitud del Hablante</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Declarativas</strong></td>
+                        <td>Transmitir información.</td>
+                        <td class="ejemplo">La capital de Francia es París.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Interrogativas</strong></td>
+                        <td>Solicitar respuesta.</td>
+                        <td class="ejemplo">¿Has terminado los deberes?</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Imperativas</strong></td>
+                        <td>Dar órdenes o ruegos.</td>
+                        <td class="ejemplo">Tráeme un vaso de agua.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Exclamativas</strong></td>
+                        <td>Expresar emoción.</td>
+                        <td class="ejemplo">¡Qué alegría verte de nuevo!</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Desiderativas</strong></td>
+                        <td>Expresar un deseo.</td>
+                        <td class="ejemplo">Ojalá ganemos el campeonato.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dubitativas</strong></td>
+                        <td>Expresar duda.</td>
+                        <td class="ejemplo">Tal vez llegue un poco tarde.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 9: Enunciado y Enunciación -->
+<div class="slide-container" id="slide9">
+    <h2 class="slide-title">Enunciado y Enunciación</h2>
+    <div class="content-area">
+        <div class="grid-content">
+            <div class="tile">
+                <h3>Enunciado (Dictum)</h3>
+                <p>Contenido proposicional. Es lo que se comunica.</p>
+                <p class="ejemplo">"Está manchado porque se cayó."</p>
+            </div>
+            <div class="tile">
+                <h3>Enunciación (Modus)</h3>
+                <p>Actitud del hablante ante el contenido. El acto de decir.</p>
+                <p class="ejemplo">"Se cayó, porque está manchado."</p>
+            </div>
+        </div>
+        <div class="accent-box" style="background: #fdf6e3; padding: 15px; border-radius: 8px; border: 1px solid #dcd3b6; margin-top: 15px;">
+            <p><strong>El "No" como modificador oracional:</strong> Altera la polaridad de todo el enunciado y se vincula al <strong>Modus</strong> (la perspectiva del hablante sobre la verdad de la oración).</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 10: Pruebas de Distinción -->
+<div class="slide-container" id="slide10">
+    <h2 class="slide-title">Pruebas de Distinción</h2>
+    <div class="content-area">
+        <div class="table-layout">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Complemento</th>
+                        <th>Definición</th>
+                        <th>La Prueba</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>De la Enunciación</strong></td>
+                        <td>Afecta al acto de decir.</td>
+                        <td><strong>"Te digo sinceramente que..."</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Del Enunciado</strong></td>
+                        <td>Afecta al contenido.</td>
+                        <td><strong>"Desde un punto de vista técnico..."</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="tile" style="margin-top: 15px;">
+            <p><strong>El Tópico:</strong> Elemento inicial entre comas que marca el marco interpretativo del enunciado.</p>
+            <p class="ejemplo">"Matemáticamente, el resultado es impecable."</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
